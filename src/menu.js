@@ -1,5 +1,5 @@
-// Chilli King - complete menu transcribed from the four menu pages uploaded on 11 Dec 2026.
-// Prices are in INR. Combo offers are listed at the advertised combo price.
+// Chilli King - complete menu
+// Prices are in INR.
 export const MENU = [
   {
     category: 'Soups',
@@ -83,8 +83,10 @@ export const MENU = [
       { id: 'noodles-schezwan-chicken', name: 'Schezwan Noodles - Chicken', price: 200, veg: false },
       { id: 'noodles-peri-peri-veg', name: 'Peri Peri Noodles - Veg', price: 160, veg: true },
       { id: 'noodles-peri-peri-egg', name: 'Peri Peri Noodles - Egg', price: 180, veg: false },
-      { id: 'noodles-peri-peri-chicken', name: 'Peri Peri Noodles - Chicken', price: 210, veg: false },
-      { id: 'noodles-burnt-garlic-veg', name: 'Burnt Garlic Noodles - Veg', price: 160, veg: true },
+      { id: 'noodles-peri-peri-chicken', name: 'Peri Peri Noodles - Chicken', price: 210, veg: false }
+    ]
+  },
+  { id: 'noodles-burnt-garlic-veg', name: 'Burnt Garlic Noodles - Veg', price: 160, veg: true },
       { id: 'noodles-burnt-garlic-egg', name: 'Burnt Garlic Noodles - Egg', price: 180, veg: false },
       { id: 'noodles-burnt-garlic-chicken', name: 'Burnt Garlic Noodles - Chicken', price: 210, veg: false },
       { id: 'noodles-chilli-garlic-veg', name: 'Chilli Garlic Noodles - Veg', price: 170, veg: true },
@@ -151,7 +153,7 @@ export const MENU = [
       { id: 'addon-extra-timepass', name: 'Extra Timepass', price: 30, veg: true }
     ]
   },
-  {
+{
     category: 'Beverages',
     items: [
       { id: 'bev-water-1l', name: 'Water Bottle (1 Ltr)', price: 20, veg: true },
@@ -234,8 +236,3 @@ export const MENU = [
 ];
 
 export const TABLES = 10;
-'''
-path = "/mnt/data/menu.js"
-with open(path, "w", encoding="utf-8") as f:
-    f.write(content)
-print(path)
