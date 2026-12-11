@@ -84,9 +84,7 @@ export const MENU = [
       { id: 'noodles-peri-peri-veg', name: 'Peri Peri Noodles - Veg', price: 160, veg: true },
       { id: 'noodles-peri-peri-egg', name: 'Peri Peri Noodles - Egg', price: 180, veg: false },
       { id: 'noodles-peri-peri-chicken', name: 'Peri Peri Noodles - Chicken', price: 210, veg: false }
-    ]
-  },
-  { id: 'noodles-burnt-garlic-veg', name: 'Burnt Garlic Noodles - Veg', price: 160, veg: true },
+      { id: 'noodles-burnt-garlic-veg', name: 'Burnt Garlic Noodles - Veg', price: 160, veg: true },
       { id: 'noodles-burnt-garlic-egg', name: 'Burnt Garlic Noodles - Egg', price: 180, veg: false },
       { id: 'noodles-burnt-garlic-chicken', name: 'Burnt Garlic Noodles - Chicken', price: 210, veg: false },
       { id: 'noodles-chilli-garlic-veg', name: 'Chilli Garlic Noodles - Veg', price: 170, veg: true },
