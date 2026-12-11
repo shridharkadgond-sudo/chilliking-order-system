@@ -1,4 +1,4 @@
-content = r'''// Chilli King - complete menu transcribed from the four menu pages uploaded on 11 Dec 2026.
+// Chilli King - complete menu transcribed from the four menu pages uploaded on 11 Dec 2026.
 // Prices are in INR. Combo offers are listed at the advertised combo price.
 export const MENU = [
   {
